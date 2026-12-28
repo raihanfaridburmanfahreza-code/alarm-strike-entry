@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 EXCUSE = (
-    "I skipped 5:15 because you've made me scream before sunrise since February "
-    "and the tags are still on your running shoes."
+    "I stayed quiet because the man downstairs has hit his ceiling with a broom "
+    "at 6:30 for three years, and today I took his side."
 )
 
 
